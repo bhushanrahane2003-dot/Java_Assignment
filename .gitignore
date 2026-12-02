@@ -1,0 +1,16 @@
+# Build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log

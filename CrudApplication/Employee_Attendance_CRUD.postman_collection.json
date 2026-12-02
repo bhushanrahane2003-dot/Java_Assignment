@@ -1,0 +1,125 @@
+{
+  "info": {
+    "name": "Employee Attendance Management System",
+    "description": "Postman collection for testing all 5 CRUD operations of the Spring Boot Employee Attendance Management System.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Create Attendance Record (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"employeeId\": \"EMP001\",\n  \"employeeName\": \"Aarav Sharma\",\n  \"department\": \"Engineering\",\n  \"attendanceDate\": \"2026-12-02\",\n  \"checkInTime\": \"09:15:00\",\n  \"checkOutTime\": \"18:05:00\",\n  \"attendanceStatus\": \"Present\",\n  \"remarks\": \"On time\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/attendance",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "attendance"
+          ]
+        }
+      }
+    },
+    {
+      "name": "2. Get All Attendance Records (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/attendance",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "attendance"
+          ]
+        }
+      }
+    },
+    {
+      "name": "3. Get Attendance Record by ID (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/attendance/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "attendance",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "4. Update Attendance Record (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"employeeId\": \"EMP001\",\n  \"employeeName\": \"Aarav Sharma\",\n  \"department\": \"Engineering\",\n  \"attendanceDate\": \"2026-12-02\",\n  \"checkInTime\": \"09:15:00\",\n  \"checkOutTime\": \"13:30:00\",\n  \"attendanceStatus\": \"Half-Day\",\n  \"remarks\": \"Left early for medical appointment\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/attendance/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "attendance",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "5. Delete Attendance Record (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/attendance/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "attendance",
+            "1"
+          ]
+        }
+      }
+    }
+  ]
+}
